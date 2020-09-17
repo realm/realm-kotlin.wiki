@@ -1,0 +1,1 @@
+This page contains a list of Kotlin resources we found interesting for some reason. They are stored here as they are otherwise being deleted from Slack after 90 days.
